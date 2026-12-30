@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1015">
+  <title>Agent Harness — Installation</title>
+  <meta name="description" content="Four skills for Claude Code and Codex, 14 task briefs and 128 engineering principles. Install with a single prompt.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Software is solved? · Agent Harness">
+  <meta property="og:description" content="A field guide to the checks that matter when agents write software. 128 principles and 14 task briefs in English and French.">
+  <meta property="og:url" content="https://redahamouche.github.io/mobile-app-harness/">
+  <meta property="og:image" content="https://redahamouche.github.io/mobile-app-harness/assets/share.png">
+  <meta property="og:image:alt" content="Agent Harness. Software is solved? Two requests for one seat. The database should contain one booking.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="init.js"></script>
+  <script defer src="data/agents.js"></script>
+  <script defer src="data/core.js"></script>
+  <script defer src="data/server.js"></script>
+  <script defer src="data/client.js"></script>
+  <script defer src="data/practice.js"></script>
+  <script defer src="data/cases.js"></script>
+  <script defer src="book.js"></script>
+  <script defer src="chapters.js"></script>
+  <script defer src="install.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip" data-fr="Aller au contenu">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <button id="menu" aria-controls="rail" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+      <a class="brand" href="#start"><img width="30" height="30" src="assets/mark.svg" alt="">Agent Harness</a>
+      <div class="spacer"></div>
+      <a class="git" href="https://github.com/RedaHamouche/mobile-app-harness">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+      <div id="langs" role="group" aria-label="Language / Langue">
+        <button lang="fr" aria-pressed="false">FR</button><button lang="en" aria-pressed="true">EN</button>
+      </div>
+      <a class="git" href="#brief" id="compose" data-fr="Brief agent">Build a brief</a>
+      <a class="primary" href="#start" id="install"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="m3 5 6 6-6 6m9 0h7"/></svg><span data-fr="Installer">Install</span></a>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside id="rail">
+      <div class="overline" data-fr="Guide pratique">Field guide</div>
+      <nav id="sections"></nav>
+      <div class="extras">
+        <a class="mobilegit" href="#brief" data-fr="Brief agent">Build a brief</a>
+        <a id="guide" href="guide.md" data-fr="Guide complet ↗">Full guide ↗</a>
+        <a id="sources" href="sources.md">Sources ↗</a>
+        <a class="mobilegit" href="https://github.com/RedaHamouche/mobile-app-harness">GitHub ↗</a>
+      </div>
+      <a class="by" href="https://x.com/reda_spliz" target="_blank" rel="noopener noreferrer">@reda_spliz ↗</a>
+    </aside>
+    <main id="content" tabindex="-1">
+      <section id="principles" hidden>
+        <h1 data-fr="Principes d’ingénierie">Engineering principles</h1>
+        <p class="intro" data-fr="Choisis les risques du changement. Chaque règle indique ce que l’agent doit faire et la preuve à rapporter. Ouvre une fiche pour voir les exemples et les outils utiles.">Choose the risks your change introduces. Each rule tells the agent what to do and what evidence to return. Open a rule for examples and tools.</p>
+        <div class="toolbar">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="7.2"/><path d="m16.2 16.2 5 5"/></svg><input type="search" id="q" aria-label="Search"></label>
+          <button id="expand" class="button"></button>
+        </div>
+        <div id="filters" role="group"></div>
+        <div id="matches" role="status" class="sr"></div>
+        <div id="results"></div>
+      </section>
+      <section id="brief" hidden>
+        <h1 data-fr="Brief pour l’agent">Agent brief</h1>
+        <p class="intro" data-fr="Choisis une tâche et ajuste les contrôles. Copie les consignes dans Claude Code ou Codex avec le ticket et les chemins concernés.">Choose a task and adjust the checks. Paste the brief into Claude Code or Codex alongside your ticket and file paths.</p>
+        <label class="overline" for="task" data-fr="Tâche">Task</label>
+        <select id="task"></select>
+        <p id="goal"></p>
+        <div class="row"><h2 id="checks"></h2><button id="reset" class="textlink" data-fr="Réinitialiser">Reset</button></div>
+        <div id="shortlist" class="panel"></div>
+        <div class="actions">
+          <button id="copy" class="primary" data-fr="Copier le brief">Copy brief</button>
+          <button id="preview" class="button" aria-controls="manual" aria-expanded="false" data-fr="Aperçu">Preview</button>
+          <span id="message" role="status"></span>
+        </div>
+        <textarea id="manual" readonly hidden></textarea>
+        <p class="note" id="cli"></p>
+      </section>
+      <section id="reader" hidden></section>
+      <noscript>Read the <a href="guide.md">guide</a> or the <a href="guide.fr.md">guide en français</a> with JavaScript disabled.</noscript>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1015">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>Agent Harness · Claude Code &amp; Codex</title>
+  <meta name="description" content="128 règles et 14 briefs pour Claude Code et Codex. Un seul prompt pour adapter le kit à ton projet.">
+  <meta property="og:title" content="Agent Harness · Claude Code &amp; Codex">
+  <meta property="og:description" content="128 règles d’ingénierie. 14 briefs. Un seul prompt pour ton projet.">
+  <meta property="og:image" content="https://redahamouche.github.io/mobile-app-harness/x/card.png">
+  <meta property="og:image:alt" content="Agent Harness · Claude Code &amp; Codex · @reda_spliz">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@reda_spliz">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="access.css">
+  <script defer src="post.js"></script>
+  <script defer src="access.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><img width="30" height="30" src="../assets/mark.svg" alt="">Agent Harness</div>
+      <div class="spacer"></div>
+      <div id="langs" role="group" aria-label="Langue / Language">
+        <button lang="fr" aria-pressed="true">FR</button><button lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <img class="stack" src="stack.svg" alt="" width="500" height="178">
+    <h1 data-en="A kit for your coding agents">Le kit pour tes agents</h1>
+    <p class="lead" data-en="128 rules and 14 briefs for Claude Code and Codex.">128 règles et 14 briefs pour Claude Code et Codex.</p>
+    <form novalidate autocomplete="off">
+      <label for="tweet" data-en="Paste the link to the original post">Colle le lien du tweet d’origine</label>
+      <div class="field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13 4-4m-6.4 1.8-2 2a4.5 4.5 0 0 0 6.4 6.4l3-3m1.4-3 2-2A4.5 4.5 0 0 0 12 4.8l-3 3"/></svg>
+        <input id="tweet" type="url" enterkeyhint="go" spellcheck="false" autocapitalize="off" placeholder="x.com/reda_spliz/status/…" aria-describedby="notice" required>
+        <button type="button" id="paste" data-en="Paste" hidden>Coller</button>
+      </div>
+      <p id="notice" role="status" aria-live="polite"></p>
+      <button class="primary" type="submit"><span data-en="Get the kit">Accéder au kit</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      <details>
+        <summary data-en="Where do I find the link?">Où trouver le lien ?</summary>
+        <p data-en="Return to the post by @reda_spliz that brought you here. Tap Share, then Copy link. Only your browser checks the link.">Sur le tweet de @reda_spliz qui t’a amené ici, appuie sur « Partager », puis « Copier le lien ». Le lien est vérifié sur ton appareil.</p>
+      </details>
+      <noscript>Active JavaScript pour vérifier le lien sur ton appareil.</noscript>
+    </form>
+  </main>
+  <footer><a href="https://x.com/reda_spliz" target="_blank" rel="noopener noreferrer"><span data-en="By Reda Hamouche">Par Reda Hamouche</span> <strong>@reda_spliz ↗</strong></a></footer>
+</body>
+</html>

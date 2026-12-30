@@ -1,0 +1,288 @@
+{
+  "fr": {
+    "LICENSE": [
+      "9a5db7adf5e35c149095c1893917695d38f8305497918b7ce8faa48b1240bab0"
+    ],
+    "README.md": [
+      "118161f800ba5c419ab5f8a2aaf84a73e9ea4c78f8d7ee2427a5f605aafef7fd",
+      "866e48fcce0ab121919af601b1bab1439db4e7e71dabca857441336376571576"
+    ],
+    "briefs/agent.md": [
+      "fcdc18f56ee835137e50ec0981ccdbaf6f24c0502a040bc58144af796e8764f2",
+      "7b35122c6dceaf644995b07af346f3d628b14efc1e50ede8333b734bd682d275"
+    ],
+    "briefs/architecture.md": [
+      "78e31453e0d6f159b008693e746326cfa67fb949239916bf633a9f5776936c18",
+      "91869731540ded0b7419cdb8f8fac8419d92128030ab3c204939645be79ebdce"
+    ],
+    "briefs/auth.md": [
+      "1d7a59215e966b8c852ee73c03f5c6ae33836a73152a0e92bfdb3ac59bb3fa8b",
+      "cac77e071c33b41798b4f3ce6c235bc6302fe08186caaf37ad6e127827a3d48f"
+    ],
+    "briefs/bug.md": [
+      "f197f110fd0c3e65eb91b0d428348482f27d99d95628e5c30b527d1b3500ed51",
+      "8c478c867988da6aba3c96d04e342de07bce789d2748b31ef8929e1daa7c13d6"
+    ],
+    "briefs/concurrency.md": [
+      "97b59613b9062091eccdf8484aa16ed2b1002c7ed0cc0e5222024235e2cda53a",
+      "8e949b3443cc80aa386e791655b8af9a76d3dadcd3046778e1f41874f9f28cac"
+    ],
+    "briefs/copy.md": [
+      "9798ba04a3a710dbdf92bc3ccd35819ccd163a7c7c561caae5c5bf3e5f52193c",
+      "7c12ccc45b45834e9e0f0aa0d01f390bfecf93dad307f1ed19afc5d4947845d0"
+    ],
+    "briefs/gesture.md": [
+      "d9aced1989cecd5768542a141010f20a68eecc25117e1a4a7f75c2cb2c6084a5",
+      "11b591302485673a06cc083f76cc828740cef901123d7e810e930f091d2d9f30"
+    ],
+    "briefs/migration.md": [
+      "477bf7f4e76daefb631125f5fa36530efbcb5d33524e8884f50d2b09ef55207a",
+      "6b1699e72ec174ded562bb6e00688b48800ecaed104cb96677137d64f5aa82d1"
+    ],
+    "briefs/offline.md": [
+      "51c40e8d3e2aeb723b2e5ee2b0273cb6be2e917b090b623904a51cd3c1c6e775",
+      "d000e9bfea85e5efb3472dd92eafb84a310cf72bc63b7b75e60b881e8e896adf"
+    ],
+    "briefs/release.md": [
+      "c889fa586d4d45b8d240bc838247db5b17f03b0abf5e9f15292407277172cc70",
+      "761304d89b289b02f1f6641a135f9bdc8736a6e7f4f3c06d54693ed60ca6ac2e"
+    ],
+    "briefs/review.md": [
+      "22fd6f60c43c699f75dbaec9fa4e14b1e4020a56100e01090834c8e1ab1659bf",
+      "c123e49031d92d901c069da4818eafa3ba93e6d7cce426935ff5f45e2d279e25"
+    ],
+    "briefs/screen.md": [
+      "3e6fa42e740d1eec6e04758d070e0af1e4d34904c164da378631a5f7000217b0",
+      "bb6018b91d2e8337201dc7f0bb91faebc88d5f0ee743b877a4b4aecee77e484a"
+    ],
+    "briefs/web.md": [
+      "d3f2cc4c6a90f5f30b57fe82d29a143600a4e2d4df57e04930e89ddd11adb87f",
+      "7cfc81f7a288d2af429a228edfb9d67aefcf643c79f24a9fc4c8d82803d50b88"
+    ],
+    "briefs/write.md": [
+      "f4b7bb40a504deaaf7eb9edc7aa58dfb7de1b465c207c78e846d573900e1a32d",
+      "32c285ef010d328711a1b9418bf8d754218b1c1cd72101b2f2d3cd981d90f1fb"
+    ],
+    "route.cjs": [
+      "826a8aab0739574fbbb0458dc544b918e74778226960623af958dea6ef49a644"
+    ],
+    "routes.json": [
+      "ac00c1cac05cc21e393f4b150665808df81693606c79b3e94d63a25cdbb07bb6"
+    ],
+    "rules/agent.md": [
+      "ee400bca88961786237776f6a557ae89f66be20d44220b5d8585d26c327b1e3f"
+    ],
+    "rules/api.md": [
+      "c414388bc3cd8ee12838029db27f14da09c5c85ee225a8906a646511a154e3cb",
+      "ace7c0f66991e7df69a66482c03c45b18fb3c17aa4fc214338d31ad8b77b1635"
+    ],
+    "rules/core.md": [
+      "e5f6daa6604f258d82e044ebef6b8a4fa50b11135052f39b38321772eda53dd8"
+    ],
+    "rules/data.md": [
+      "36dc5b119b07bc0af16b3473c86ddd90d7fe579983f570bf3235a6148b400abf"
+    ],
+    "rules/front.md": [
+      "413368855c93ca3604e0bff46cdb642ca827ce30eea82ff655b236404e41ea53",
+      "f453d6eb4d6e10658a89a9f157890759f237eca77983c4aaeb031e3489f6a8e7"
+    ],
+    "rules/http.md": [
+      "7c2ef3b4a1263f6894dd13409831addd920560fb20bc22bec243893c8636347e",
+      "8fff76c3c9492f54c40892fcc2da0cd725e62b485fdc8aa8496ee187a41d5cef"
+    ],
+    "rules/mobile.md": [
+      "71f221e99530f068c1139440da4e8c5f634e8c5d72278b9889639ea92dff3a9a",
+      "3ad9403f58bb2869ddab6bb44f8663b35a901e592cb4fd08f48b5ee76026da5d"
+    ],
+    "rules/motion.md": [
+      "75f3cd3773bc5e2a940efdf706fd285630fb3b61a1c156acb5eafa227ea1df9c"
+    ],
+    "rules/network.md": [
+      "90e2142a355689d6aa02108829b9d593c274748d7e02276c79710b6acf351875",
+      "ee5f94b9719bbab99fddf11dc1fca4702b03a611113d3e181a1e9af909ac3e9b"
+    ],
+    "rules/ops.md": [
+      "1d384e1ba777af17e64f3bba79ab93045c2adf158aa21b60b59ffcfea47d69d6",
+      "ddb6900b7c3d3e4cb74670c0dffc7ef4e549c6c08f1c22d981b49a262b49c837"
+    ],
+    "rules/privacy.md": [
+      "3538ca94b0099684cee60459a6b36311d80b82673e6a183b64f6f137fb97381a",
+      "94c8bc11ebd92c205f92a377b5dde13fea42355ed7aff25ef057fba6392da147"
+    ],
+    "rules/state.md": [
+      "4d553b210453d00b904ac6a22e5a2421217ed073e5781aefb61859b9bc6d39a0",
+      "998ee03a631269da605d9a1c65a919307e66410d5259b5f79bba158355abc5a9"
+    ],
+    "rules/ui.md": [
+      "333651c3aa3e1668beed8af98fdd33f8639bbd50684a8c5f910d2a3b2b3702ea",
+      "31e14aec7d848efa39d35a6030e24c9fc9e0e5a53c457dc0f1e63a0af7495b79"
+    ],
+    "rules/ux.md": [
+      "1c63ad54a9e6639c49a290275a5de57487a1d8e45cc7693dddabaebde8676175",
+      "8a3f8e58220a225d8cd48f873c053b14fe89b669b104e1bd1c4247860e2f39e7"
+    ],
+    "rules/web.md": [
+      "2015dfcca4382fa0a9d6665e956ba0fc0823d7eb461f004234107fa03c2518ce",
+      "c6a4322954ced5990408426b86c5671b3d1317d4eb400dfdde2c482c626f64c2"
+    ],
+    "skills/harness-api/SKILL.md": [
+      "900e6f89951a0c023122d8122b05455dcd1561f4e68cb43abc212c3e5a71dc57"
+    ],
+    "skills/harness-debug/SKILL.md": [
+      "898c77f73b67b3610c0ad63a82e5439e260c8048eff5192071c83f8b9179c7ca"
+    ],
+    "skills/harness-review/SKILL.md": [
+      "ba62376486a96d6637c2a0be324b3d58be212f5ce299448d3cc06bb67ff7ced7"
+    ],
+    "skills/harness-ui/SKILL.md": [
+      "2bd42e12119539c5d8f553ec8de772b67f1939b895b8878f28fd2326cee43136"
+    ],
+    "workflow.md": [
+      "1db31921e603d478d1d0b0c3284758ea38e89fb09232167767e71725c0175b07",
+      "916c355f21630d8f52761adf71ebfeae15fdca347a3b7d14f34a81a92800e986"
+    ]
+  },
+  "en": {
+    "LICENSE": [
+      "9a5db7adf5e35c149095c1893917695d38f8305497918b7ce8faa48b1240bab0"
+    ],
+    "README.md": [
+      "9522440919b2d4c0e2ac369598438706d3482137f1cd371be3d659936e6a1ac4",
+      "7ae65401a11d89726f4994c286572225d50d8b4462fdff759e18286c602dffbe"
+    ],
+    "briefs/agent.md": [
+      "c075a7466a524452c853117575390cf31838724bd9d0de0cba85b62ea07133bf",
+      "f4c0ef8575346ed5c2c426a16fbab090b1365be0cd0ef1528bdcda0764e1316e"
+    ],
+    "briefs/architecture.md": [
+      "fba57a7849df9b54a26afa7f4da47583f634f3fef8a096a9f71d2cb2ecd59ecc",
+      "610e571823d57e6d04a24ed64334cd4a0b7fa9cb5ffd3a6c42941d59c753c32c"
+    ],
+    "briefs/auth.md": [
+      "c3112567403211aafe12515501acc8e86feffe2b544345ccc40a28f187657df9",
+      "d8087d0445bc190f0584f597656e6c549388a6c84b27b85cc170124cf3db3af3"
+    ],
+    "briefs/bug.md": [
+      "ff59cce785df9ae9fc7402afdfd74db4e93dc216f1f4dadd5e2a7b9ff1d7edca",
+      "97624eface3d9cf92e6194f73d5aa088496572778fe2a2e66fac6209808633f8"
+    ],
+    "briefs/concurrency.md": [
+      "faab0797f9f76a2850a28a0fc42cbb7e4884acfbdb1f9e52a510bcd7261af328",
+      "34034500d8729cb8e7a88b11a4d429099f4ddc9ed8a47978a53bc50cfa8dbb1d"
+    ],
+    "briefs/copy.md": [
+      "03e4de90410e77ad36cdd790a446db46d9930e737ba2c7966a201c7e498bef16",
+      "738c15314c738734acd8aaca4112d638ba9cfeff1c63ef722b20f420ca692948"
+    ],
+    "briefs/gesture.md": [
+      "7a8116b856afb2a273cbdfb2fd34f000346b07cc9db4cfa77b2e945ecb5d23b3",
+      "58499435cc57564b6d7e7cbb9f1023cdc4f47eab375777bddad6d8fb776b1390"
+    ],
+    "briefs/migration.md": [
+      "9ad61f6d7c23962e3a3968828eb8b5f60b9074d6b4876cf496ededfe25fb32d3",
+      "782fb09e6f2ac5630f93b3408a041f7a8dcd4c9dcbbea4e9d4a279689b09f867"
+    ],
+    "briefs/offline.md": [
+      "d4f89a14f46f08aee5694ec87cefb60c4646fb9c993e7afa1404c199cb1f9f3b",
+      "ba0a46d12aa31c76b9cae26bc39d99ee5351a7df7bd4b42e5a1286161cafd283"
+    ],
+    "briefs/release.md": [
+      "cf0699d6510b9db695662f36d329ff6edfa4d06952a07cd4dfefb5bb331d7579",
+      "5f3cc70b60be88b79435d1e242d0e9c379c5c55cadcb9367d5a9afb1831efc69"
+    ],
+    "briefs/review.md": [
+      "8facf7b1ee4eec6c27e56cd6d3020692cbcb9df3e872de38be21e991a34372fa",
+      "05f81df34a4700a5a41cd819cfce61953e006a75a2ce0ca879c4d06cb99b6daf"
+    ],
+    "briefs/screen.md": [
+      "ece04985247755f85caca2d1439a20ad9a39d2ecf35aee6cd7c1f10cdc7ce4de",
+      "055a13f8ac955132dfaf097d420d7675dead21038d646a900a0c3c0ee0b37759"
+    ],
+    "briefs/web.md": [
+      "57bf8da82f018397f0345fc8dfde3806f7e63bfebafe9512b8d8bd447986fe3b",
+      "9f04e9f83ede8704302df3c9c64a3929108da676df3cc9b08a46c9fee910222d"
+    ],
+    "briefs/write.md": [
+      "14f2f8a18012e2d25902e6fe91ac4ee8ae03b758cf46c254a536829ec48375f6",
+      "8c6f8296f4385613954b2cd1fba8e9e26163aff82c7b72c8855298a9205221f9"
+    ],
+    "route.cjs": [
+      "826a8aab0739574fbbb0458dc544b918e74778226960623af958dea6ef49a644"
+    ],
+    "routes.json": [
+      "521f6622aabc986ad328e9b08d85981c10fd01522a09772390cf36ae757fe602"
+    ],
+    "rules/agent.md": [
+      "59f53eb10b1871d570c4f026cda82bd311cebd1653751ca545383036124dd4e3"
+    ],
+    "rules/api.md": [
+      "690f78d0035e0b5ff374956dcd5c0d8b10102a25c447b211853ff853b4d63125",
+      "d7e18aee1cb27b072f5da89211f98a236c44ffbacb2246ea877f2f88469ee04e"
+    ],
+    "rules/core.md": [
+      "9ba989cc34dc654a7511590c0fca2068790a4a722efe189b2504a895e168c212"
+    ],
+    "rules/data.md": [
+      "de666fbb77eeccbca3fe0e2594d6ef83926d835e684c1bb2cb0529b6b61f8cda",
+      "18cb380ac97366e8e31c7c4ab2016ac88aea38993e0a1c3a23a1aeae06dde232"
+    ],
+    "rules/front.md": [
+      "1bb62f96de9f0d8bfc7de8ac5eae26d0a1b3aa330c7c2e4f19db4d86340e27f8",
+      "145dbed1e95c37aa502d2fe80d6cd1b6a817533f500b3ba7adcef06d9cc82f85"
+    ],
+    "rules/http.md": [
+      "b83cc883b6cfb4bc963d700432b86324a6664a47192c7caede680fb5a11acfa9",
+      "a98c50e44575bfd02431de85d3454ad942f55f71dcbdd3576b19c405c6f066f6"
+    ],
+    "rules/mobile.md": [
+      "fff7ec6232fcd6b0b94ac4c0385f20acbc0afa5369575aa41c26e60a996c8255",
+      "fb5cbc5b04b50ed3b83c129d1080acbc64a7372f29e985974a7d26b8fc6c5a97"
+    ],
+    "rules/motion.md": [
+      "42a21865f73abe41c0a75ff1e6bec12f5457ce0ca2e7dc4100b010a28b12fa95"
+    ],
+    "rules/network.md": [
+      "cd2156550c73ea10f59407020e32bc8de3d3c2c72de7bac6a2be8446faebb242",
+      "44cdab9d8116a5e42bfa7426a6468aec13b5240317ab26ebb6a17a76021cbd17"
+    ],
+    "rules/ops.md": [
+      "656b2a665c65c1947513280fa6d3da707fb88cabcc484c0c5bbde371175b3c12",
+      "90e6acc93a35654816ac80bd0f17c99c341dc1d5e3936c6794acc12abc24704c"
+    ],
+    "rules/privacy.md": [
+      "ad70589b4de0aeac64616789456bc965b23f90d7e053eecbe9ade39cec183f82",
+      "e4e97976a623582fd6fc6e4e1f5b7dfac5cac35ce98bb05b8642c5a2e2934af8"
+    ],
+    "rules/state.md": [
+      "f5d7e0ca38dfeb83e36e90fd955d2bcbe958ca7ddd39fdcb5a6a6fddcd6462c5",
+      "5295b18aadd57d6142e15ccfceba0b63fa2035c19c3503ea98253fc5debe1e40"
+    ],
+    "rules/ui.md": [
+      "45efaf461972650e84f90ded0d9711c15eb419d905df833cea231e5856e2b90f",
+      "e1ffbb38528878f70d25a0ab7a17f4abbecc2d2d19ef4ed351d7f05b9aba2604"
+    ],
+    "rules/ux.md": [
+      "b08198215ce4e2ee9cfd554fa9250a6120aa28e21ddc1f99cd568dab616fc7c9",
+      "249775f1ca2d65f07ae17f023f58116dea3a729e3faeae6fdc2b95d10c66f91b"
+    ],
+    "rules/web.md": [
+      "bffd55c0ed5299aad77f40738015faa207d9ba5e479ebae389f02f2cb566020b"
+    ],
+    "skills/harness-api/SKILL.md": [
+      "831a9e9e225a0c0893ae9c9674e2c6369ccde2f2f1b2aae1d410f3868fa12889"
+    ],
+    "skills/harness-debug/SKILL.md": [
+      "7984cb66142e5abbc0fb1b45545d3980abbd3f8f46e36c7204e27bf3f3240499"
+    ],
+    "skills/harness-review/SKILL.md": [
+      "d78fe5463bc5c9bf0b2b0eec822070cc7b21b74d5cbde09937f8e46dc6b7c427"
+    ],
+    "skills/harness-ui/SKILL.md": [
+      "71a9b3e6b32701294eb336a85ac0e589524df0ecad9d2f5fb30fbc1c60098fab"
+    ],
+    "workflow.md": [
+      "a6fc05d8539e9e84a45c99111d4b742714b0725153b3ea806704c45f3ea80034",
+      "7a4258aa178b2be63a69a544d709d63e63c2fe90ae4ad90db1688ab90324a1f9"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+header{position:static}
+.top{max-width:1120px}
+.brand img{display:block}
+main{width:min(92%,620px);margin:auto;padding:26px 0;text-align:center}
+.stack{display:block;width:min(100%,500px);height:auto;margin:0 auto 14px}
+h1{font-size:clamp(29px,7.5vw,46px);font-weight:690;letter-spacing:-.045em}
+.lead{color:var(--muted);font-size:clamp(16px,3.4vw,18px);margin:10px auto 0;text-wrap:balance}
+form{margin:34px auto 0;max-width:456px;text-align:left}
+label{font-weight:570;font-size:15px;display:block;margin-bottom:8px}
+.field{display:flex;align-items:center;border-radius:12px;background:var(--panel);border:1px solid #414956;padding:0 8px 0 14px;gap:10px}
+.field:focus-within{border-color:var(--blue);outline:3px solid var(--active)}
+.field svg{color:var(--sub);flex:none}
+input{flex:1;width:100%;min-width:0;border:none;background:none;padding:0;outline:none!important;min-height:54px;font-size:16px}
+input::placeholder{color:var(--sub)}
+#paste{flex:none;white-space:nowrap;color:var(--blue);font-weight:580;font-size:14px;padding:0 8px;min-height:44px}
+#paste:hover,summary:hover{color:var(--text)}
+#notice{font-size:14px;line-height:1.45;color:#ffb0a7;margin-top:10px}
+#notice:empty{display:none}
+#notice:is([data-state="pending"],[data-state="manual"],[data-state="checking"]){color:var(--muted)}
+form .primary{margin-top:14px;min-height:52px;width:100%;font-size:16px;border-radius:12px}
+details{text-align:center;font-size:14px;color:var(--muted)}
+summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;list-style:none;min-height:44px;margin-top:8px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+details p{max-width:42ch;margin:auto;text-wrap:pretty}
+footer{text-align:center;padding:18px 8px 30px;color:var(--sub);font-size:14px}
+footer a{min-height:44px;align-items:center;display:inline-flex;gap:8px}
+footer strong{color:var(--muted);font-weight:560}
+footer a:hover strong{color:var(--blue)}
+@media(max-width:580px){
+  main{width:89%;padding-top:22px}
+  form{margin-top:28px}
+  .stack{margin-bottom:15px}
+  .field{gap:6px;padding:0 5px 0 10px}
+  footer{padding-bottom:16px}
+}
+@media(max-height:680px){
+  .stack{width:265px;max-width:100%}
+  main{padding:14px 0}
+  form{margin-top:16px}
+  footer{padding:4px 0}
+}
